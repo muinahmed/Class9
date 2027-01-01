@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<title>দশ পাপড়ির নকশা</title>
+<meta name="claude:search" content="An interactive Bangla New Year 2027 greeting styled as red nakshi kantha embroidery. Tapping ten petals stitches a flower and reveals a playful line for each, then opens a poem, stitched fireworks and a story the reader finishes in their own words. A digital greeting card.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Galada&family=Hind+Siliguri:wght@400;500;600&display=swap">
+<style>
+:root{--red:#a8132c;--deep:#4d0718;--cot:#fff1dc;--gold:#ffb92e;--teal:#12a5a0;--pink:#ff8fae}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:dark;background:var(--red);color:var(--cot);font:400 18px/1.7 "Hind Siliguri","Noto Sans Bengali",sans-serif;overflow-x:clip}
+h1,h2{font-family:Galada,"Hind Siliguri",cursive;font-weight:400;line-height:1.3;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,56px)}h2{font-size:clamp(34px,5.4vw,52px)}
+p{margin:0}
+button{font:600 18px/1.3 "Hind Siliguri",sans-serif;min-height:50px;padding:10px 24px;border:0;border-radius:8px;background:var(--gold);color:var(--deep);cursor:pointer}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+[hidden]{display:none!important}
+
+#cloth{min-height:100svh;padding:clamp(28px,4vw,52px);position:relative;display:grid;align-items:center;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='24'%3E%3Cg stroke='%23d84a5c' stroke-width='1.6' stroke-linecap='round' opacity='.55'%3E%3Cpath d='M4 6h12M26 6h12M15 18h12M37 18h7M0 18h5'/%3E%3C/g%3E%3C/svg%3E") var(--red)}
+#cloth::before{content:"";position:absolute;inset:10px;border:3px dashed var(--gold);border-radius:14px;pointer-events:none}
+#cloth::after{content:"";position:absolute;inset:17px;border:2px dashed var(--cot);border-radius:9px;pointer-events:none}
+.in{position:relative;z-index:1;width:100%;max-width:1160px;margin:auto;display:grid;gap:10px 48px;justify-items:center;text-align:center}
+#flower{width:min(100%,54svh,560px);min-width:min(100%,290px);display:block;overflow:visible;touch-action:manipulation}
+.say{width:100%;max-width:520px;min-height:228px}
+#note{font-size:clamp(20px,2.5vw,26px);line-height:1.6;font-weight:500;text-wrap:pretty}
+.pop{animation:pop .5s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}}
+#open{margin-top:16px;scroll-margin:28px}
+@media(min-width:900px){.in{grid-template:auto auto/1.1fr 1fr;text-align:left;justify-items:start}#flower{grid-row:1/3;width:min(100%,78svh);justify-self:center}h1{align-self:end}.say{align-self:start;min-height:230px;padding-top:10px}}
+
+.pt{cursor:pointer;outline:0;-webkit-tap-highlight-color:transparent}
+.pt .base{fill:#8d0d23;stroke:var(--cot);stroke-width:2;stroke-dasharray:5 6;transition:fill .6s}
+.pt:hover .base,.pt:focus-visible .base{fill:#c42a42;stroke:var(--gold);stroke-width:3.5}
+.pt .st{opacity:0;fill:none;stroke-width:3.2;stroke-linecap:round;stroke-dasharray:8 6;transition:opacity .35s}
+.pt.on{cursor:default}.pt.on .base{fill:var(--c);stroke:var(--cot);stroke-dasharray:8 5;stroke-width:3}.pt.on .st{opacity:1}
+#needle{transition:transform .8s cubic-bezier(.5,0,.2,1);pointer-events:none}
+#needle g{animation:bob 1.3s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-11px)}}
+
+#night{background:linear-gradient(var(--deep),#7a0c24);padding:clamp(20px,4vw,52px) 0 clamp(44px,6vw,80px);text-align:center}
+#night>:not(svg){padding-inline:20px}
+#sky{display:block;width:100%;max-width:1000px;height:clamp(210px,34vw,340px);margin:0 auto 14px}
+.b{transform-box:fill-box;transform-origin:center;animation:burst 1.6s ease-out both}
+@keyframes burst{from{transform:scale(0);opacity:0}}
+.poem{font-size:clamp(21px,2.6vw,25px);line-height:1.9;margin:26px auto;max-width:620px;text-wrap:balance}
+.poem span{display:block}.poem i{font-style:normal}.wish{max-width:620px;margin:auto;text-wrap:balance}
+@media(max-width:560px){.poem i{display:block}.poem span+span{margin-top:.5em}}.wish+.wish{margin-top:14px}
+
+#story{background:var(--gold);color:var(--deep);padding:clamp(40px,6vw,76px) 20px}
+#story>div{max-width:680px;margin:auto}
+#story p{font-size:20px;margin:14px 0}
+textarea{display:block;width:100%;min-height:150px;padding:14px 16px;border:3px dashed var(--red);border-radius:10px;background:#fff8ea;color:var(--deep);font:400 20px/1.7 "Hind Siliguri",sans-serif;resize:vertical}
+textarea::placeholder{color:#8a5560}
+#copy{background:var(--red);color:var(--cot);margin-top:16px}
+#story .end{margin-top:34px;font-size:18px}
+#story .end b{display:block;font:400 26px/1.5 Galada,cursive}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<section id="cloth"><div class="in">
+ <h1 id="title">তোমার জন্য একটা নকশা, দশ দিনের সুতায়</h1>
+ <svg id="flower" viewBox="-300 -300 600 600" role="group" aria-label="দশ পাপড়ির ফুল"></svg>
+ <div class="say"><p id="note" aria-live="polite">পরিচয়ের দশ দিন, তাই দশটা পাপড়ি। সেলাইটা কিন্তু তোমাকেই করতে হবে, হাতের কাজ তুমিই ভালো পারো। একটা পাপড়ি ছুঁয়ে দেখো।</p>
+ <button id="open" hidden>নকশাটা শেষ, এবার খোলো</button></div>
+</div></section>
+
+<main id="rest" hidden>
+<section id="night">
+ <svg id="sky" viewBox="0 0 1000 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+ <h2 id="hny" tabindex="-1" style="outline:0">হ্যাপি নিউ ইয়ার, ২০২৭</h2>
+ <p class="poem"><span>যাবার আগে গেল বছর <i>একটা ভালো কাজ করেছে,</i></span> <span>শেষ পাতাটার ছোট্ট কোণে <i>তোমার নামটা রেখে গেছে।</i></span> <span>নতুন বছর, নতুন খাতা, <i>সাদা পাতা সারি সারি,</i></span> <span>তুমি লিখলে পাশে বসে <i>কালির দোয়াত ধরতে পারি।</i></span></p>
+ <p class="wish">একজন কবিকে কবিতা দেওয়ার সাহস করলাম। ভুল ধরলে ধরো, সেই অজুহাতে আরেকটু কথা হবে।</p>
+ <p class="wish">এ বছর তোমার খাতা ভরে উঠুক কবিতায়, গল্পে আর আঁকায়। আর খুব ভালো কিছু বানালে সবার আগে আমাকে দেখিও।</p>
+</section>
+<section id="story"><div>
+ <h2>গল্পটা তুমি শেষ করো</h2>
+ <p>বছরের একদম শেষে দুজন মানুষের পরিচয় হলো। একজন দারুণ লিখতে জানে। আরেকজন জানে শুধু তার লেখার জন্য অপেক্ষা করতে। তারপর নতুন বছরের প্রথম সকালে…</p>
+ <textarea id="line" aria-label="গল্পের পরের লাইন" placeholder="এখান থেকে তোমার কলম"></textarea>
+ <button id="copy">কপি করো, তারপর আমাকে পাঠাও</button>
+ <p class="end">ইতি,<b id="from">তোমার লেখার এক নম্বর পাঠক</b></p>
+</div></section>
+</main>
+
+<script>
+{
+// ───── শুধু এই দুটো লাইন বদলালেই নাম বসে যাবে ─────
+const HER = '';   // তার নাম, যেমন 'মেঘলা'
+const ME  = '';   // তোমার নাম
+// ─────────────────────────────────────────────
+const lines = [
+ 'পরিচয় মাত্র দশ দিনের। অথচ তোমার সাথে কথা বলতে বসলে মনে হয়, আগের সব পর্বও আমার দেখা।',
+ 'তুমি কবিতা লেখো। একটু সাবধানে লিখো, কেউ একজন কিন্তু প্রতিটা লাইনে নিজেকে খোঁজে।',
+ 'তোমার হাতে সুতা পড়লে নকশা হয়, কাগজ পড়লে ফুল। আমার হাতে ফোন পড়লে শুধু তোমার চ্যাটটা খোলে।',
+ 'একদিন আমার একটা ছবি এঁকো তো। দেখতে চাই, তোমার চোখে আমি কেমন। একটু সুন্দর করে দিলে আপত্তি নেই।',
+ 'এত বুদ্ধিমতী তুমি, তবু একটা জিনিস এখনো ধরতে পারোনি? নাকি ধরে ফেলে চুপচাপ হাসছ?',
+ 'তোমার গল্পে পার্শ্বচরিত্র লাগলে আমাকে ডেকো। পরে প্রমোশন দিতে চাইলে সেটাও ভেবে দেখব।',
+ '“কী করো?” লিখে পাঠাই ঠিকই। আসল কথাটা হলো, তোমার কথা মনে পড়ছিল।',
+ 'তোমার সাথে পাঁচ মিনিট কথা বললে ঘড়িতে এক ঘণ্টা চলে যায়। ঘড়িটা নষ্ট, নাকি দোষটা তোমার?',
+ 'এটা ফ্লার্টিং না, নিছক তথ্য: তোমার মেসেজ এলে আমি ফোনের দিকে তাকিয়ে একা একাই হাসি।',
+ 'দশ দিন তো হলো। এগারো নম্বর দিনটাও তোমার সাথে চাই। তার পরের দিনগুলোর দরখাস্তও তৈরি আছে।'];
+const $ = i => document.getElementById(i), bn = n => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]);
+if (HER) $('title').textContent = HER + ', তোমার জন্য একটা নকশা';
+if (HER) $('hny').textContent = 'হ্যাপি নিউ ইয়ার, ' + HER;
+if (ME) $('from').textContent = ME + ', তোমার লেখার এক নম্বর পাঠক';
+
+const P = 'M0 -74C-50 -112 -62 -172 0 -232C62 -172 50 -112 0 -74Z';
+const cols = [['#ffb92e','#a8132c'],['#12a5a0','#fff1dc'],['#ff8fae','#8d0d23'],['#fff1dc','#12827e'],['#e8501f','#ffe0a0']];
+const ring = (r, c, w, d) => `<circle r="${r}" fill="none" stroke="${c}" stroke-width="${w}" stroke-dasharray="${d}" stroke-linecap="round"/>`;
+const turn = (n, off, s) => Array.from({length:n}, (_, i) => `<g transform="rotate(${i*360/n+off})">${s}</g>`).join('');
+const inner = s => `<path class="st" d="${P}" transform="translate(0 ${-153*(1-s)}) scale(${s})" vector-effect="non-scaling-stroke"`;
+$('flower').innerHTML =
+ `<circle r="288" fill="#8d0d23"/>` + ring(288,'#ffb92e',4,'11 8') + ring(277,'#fff1dc',2.5,'7 7') +
+ turn(10, 18, `<path d="M0 -150C-24 -190 -20 -226 0 -258C20 -226 24 -190 0 -150Z" fill="#0d7f7b" stroke="#fff1dc" stroke-width="2" stroke-dasharray="6 5"/><path d="M0 -180V-240" stroke="#ffb92e" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>`) +
+ turn(10, 0, `<circle cy="-256" r="6" fill="#ffb92e"/>`) +
+ lines.map((_, i) => { const [a, b] = cols[i%5];
+  return `<g class="pt" tabindex="0" role="button" aria-label="পাপড়ি ${bn(i+1)}" style="--c:${a}" transform="rotate(${i*36})"><path class="base" d="${P}"/>` +
+   [.78,.56,.34].map((s, k) => inner(s) + ` stroke="${b}" style="transition-delay:${.2+k*.25}s"/>`).join('') + `</g>`; }).join('') +
+ `<circle r="70" fill="#ffb92e"/>` + ring(62,'#a8132c',3.5,'8 6') + ring(53,'#a8132c',2,'5 5') +
+ `<text id="num" y="13" text-anchor="middle" font-family="Galada,cursive" font-size="36" fill="#4d0718">০/১০</text>` +
+ `<g id="needle"><g><path d="M0 -236L-4 -292Q0 -304 4 -292Z" fill="#fff" stroke="#4d0718" stroke-width="1.2"/><path d="M0 -284v-9" stroke="#4d0718" stroke-width="2"/><path d="M0 -289C26 -318 44 -272 66 -296" fill="none" stroke="#ffb92e" stroke-width="3" stroke-linecap="round"/></g></g>`;
+const pts = [...document.querySelectorAll('.pt')], needle = $('needle');
+let done = [], ang = 0;
+const aim = from => { // সুচ পরের খালি পাপড়িতে যায়
+ for (let k = 1; k <= 10; k++) { const j = (from+k)%10; if (!done.includes(j)) { ang += ((j*36-ang)%360+360)%360; needle.style.transform = `rotate(${ang}deg)`; return; } }
+ needle.style.display = 'none'; };
+const mark = i => { done.push(i); pts[i].classList.add('on'); pts[i].setAttribute('aria-pressed','true');
+ $('num').textContent = done.length < 10 ? bn(done.length)+'/১০' : '২০২৭';
+ aim(i); if (done.length === 10) $('open').hidden = false; };
+const show = n => { const e = $('note'); e.textContent = lines[n]; e.classList.remove('pop'); void e.offsetWidth; e.classList.add('pop'); };
+const calm = () => matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth';
+const tap = i => { const at = done.indexOf(i); if (at >= 0) return show(at); mark(i); show(done.length-1);
+ if (done.length === 10) $('open').scrollIntoView({block:'nearest', behavior:calm()}); };
+pts.forEach((p, i) => { p.onclick = () => tap(i); p.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(i); } }; });
+
+const burst = (x, y, r, c, d, t) => `<g transform="translate(${x} ${y})"><g class="b" style="animation-delay:${t}s">` +
+ turn(16, 0, `<path d="M0 ${-r*.22}V${-r}" stroke="${c}" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/><circle cy="${-r-9}" r="4.5" fill="${d}"/>`) +
+ turn(16, 11.25, `<path d="M0 ${-r*.3}V${-r*.66}" stroke="${d}" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/>`) + `</g></g>`;
+const sky = () => $('sky').innerHTML = burst(500,158,130,'#ffb92e','#fff1dc',.3) + burst(225,200,95,'#ff8fae','#ffb92e',.8) + burst(775,190,105,'#2cc4bd','#fff1dc',1.1) + burst(70,95,52,'#fff1dc','#ff8fae',1.5) + burst(930,80,55,'#ffb92e','#ff8fae',1.7);
+const reveal = () => { $('rest').hidden = false; sky(); };
+$('open').onclick = () => { reveal(); $('night').scrollIntoView({behavior:calm()}); $('hny').focus({preventScroll:true}); };
+
+const box = $('line'), label = $('copy').textContent;
+try { box.value = localStorage.getItem('ny27-line') || ''; } catch {}
+const snap = () => window.claude?.hot?.snapshot?.(() => ({done, open: !$('rest').hidden, text: box.value}));
+box.oninput = () => { $('copy').textContent = label; try { localStorage.setItem('ny27-line', box.value); } catch {} snap(); };
+$('copy').onclick = async () => { const b = $('copy');
+ if (!box.value.trim()) { box.focus(); b.textContent = 'আগে একটা লাইন লেখো, আমি অপেক্ষা করছি'; return; }
+ try { await navigator.clipboard.writeText('তারপর নতুন বছরের প্রথম সকালে… ' + box.value.trim()); b.textContent = 'কপি হয়েছে, এবার আমাকে পাঠাও'; }
+ catch { box.focus(); box.select(); b.textContent = 'লেখাটা ধরে কপি করে নাও'; } };
+addEventListener('click', snap);
+window.claude?.hot?.ready?.(d => { if (!d) return; (d.done||[]).forEach(i => { if (!done.includes(i)) mark(i); }); if (done.length) show(done.length-1); if (d.text) box.value = d.text; if (d.open) reveal(); });
+}
+</script>
+</body></html>
